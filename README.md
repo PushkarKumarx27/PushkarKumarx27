@@ -1,64 +1,63 @@
 <h1 align="center">Pushkar Kumar</h1>
 <p align="center">
-Software Engineer | AI Enthusiast | Ex-DRDO Intern
+Data Analyst | Python | Ex-DRDO Intern
 </p>
 
 ---
 
 ## About Me
 
-I am a Computer Engineering student graduating in 2025, with a strong interest in building practical and impactful software solutions. My work spans across C++, Python, and web development, with a growing focus on artificial intelligence and data-driven systems.
+I am a Computer Science Engineering student (2025) with a strong interest in data analysis and real-world problem solving. I enjoy working with data — cleaning it, analyzing it, and turning it into meaningful insights.
 
-I enjoy working on problems that combine engineering with research, and I am particularly interested in areas such as simulation modeling, backend development, and computer vision.
+During my internship at DRDO, I worked on Radar Cross Section (RCS) data and gained hands-on experience in handling experimental datasets and extracting patterns from them. I like building projects that combine practical implementation with analytical thinking.
 
 ---
 
 ## Experience
 
-### 🛰️ Defence Research and Development Organisation (DRDO)  
-**Research & Development Intern | Jul 2022 – Aug 2022**
+### 🛰️ DRDO (Defence Research and Development Organisation)  
+**Data Analysis Intern | May 2024 – Aug 2024**
 
-- Developed a Python-based simulation model for realistic cloud visualization  
-- Worked with RCS data analysis and electromagnetic modeling techniques  
-- Improved processing precision by 15% through statistical optimization  
-- Collaborated with engineers on performance and accuracy improvements  
+- Worked on RCS (Radar Cross Section) datasets generated using Python models  
+- Cleaned, structured, and validated experimental data  
+- Automated data processing tasks using Python  
+- Analyzed multiple configurations to identify patterns and trends  
+- Documented findings for research and technical use  
 
-### 📱 Dotsquares  
-**Android Developer | May 2023 – Jul 2023**
+---
 
-- Built two Android applications using Java and XML  
-- Developed a To-Do application with database integration  
-- Designed a Tic-Tac-Toe game with basic AI logic  
-- Followed Agile practices and standard SDLC workflows  
+### 💻 Dotsquares  
+**Data & Python Trainee | May 2023 – Jul 2023**
+
+- Worked with structured datasets for data cleaning and validation  
+- Used SQL for data extraction and basic reporting  
+- Assisted in backend data processing workflows  
+- Ensured data consistency and proper structuring  
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Languages:** C++, Python, Java, SQL  
-**Frontend:** HTML, CSS, XML  
-**Tools & Platforms:** Git, GitHub, Android Studio  
-**Core Concepts:** Data Structures & Algorithms, OOP, Simulation Modeling, Basic AI  
+**Languages:** Python, SQL  
+**Libraries:** Pandas, NumPy  
+**Tools:** Excel, Streamlit, Power BI (Basic), Git  
+**Core Skills:** Data Cleaning, EDA, Data Validation, Data Processing  
 
 ---
 
-## 📌 Current Focus
+## 📌 Projects
 
-- Strengthening problem-solving through Data Structures and Algorithms  
-- Exploring Data Science and Machine Learning concepts  
-- Building backend-focused and research-oriented projects  
+- **RCS Data Analysis (DRDO Project)** – Worked on experimental datasets and identified trends across multiple configurations  
+- **Automated Title Verification System** – Built a system to detect similarity and duplication in large datasets  
+- **Smart Attendance System** – Developed a facial recognition-based attendance system using OpenCV  
 
 ---
 
-## 🎯 Career Interests
+## 🎯 Current Focus
 
-I am currently open to opportunities in:
-
-- Software Engineering  
-- Data Science  
-- Data Analysis  
-
-I am particularly interested in roles where I can contribute to meaningful systems while continuing to grow technically.
+- Improving data analysis and problem-solving skills  
+- Learning more about data science and machine learning  
+- Building projects based on real-world datasets  
 
 ---
 
@@ -70,4 +69,4 @@ Location: Jodhpur, Rajasthan, India
 
 ## 💡 Note
 
-I value building solutions that are not only functional but also meaningful and impactful.
+I believe in building simple and practical solutions that solve real problems.
